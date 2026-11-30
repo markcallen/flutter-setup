@@ -1,5 +1,8 @@
 # Flutter Setup CLI
 
+> [!IMPORTANT]
+> Flutter Setup has been superseded by [Luff](https://github.com/everydaydevopsio/luff), the actively maintained Everyday DevOps tool for Flutter. This repository preserves Flutter Setup’s history, documentation, and releases.
+
 A modern Python CLI tool for setting up complete Flutter development environments on macOS and Linux. This tool automates Flutter SDK setup, prerequisite checks, and project bootstrapping with practical defaults.
 
 ## Features
